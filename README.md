@@ -33,24 +33,27 @@
 - 🚀 Building practical projects and improving my coding skills
 - 🎯 Goal: Become a skilled Software Developer
 
+---
+
 ## 🛠️ Tech Stack
 
-\<div align="center">
+<div align="center">
 
-### 💻 Programming Languages
+### Programming Languages
 
-\<img src="[https://api.gitlytics.dev/api/logos/python.svg?variant=clay&shape=squircle&theme=gitlytics-light](https://api.gitlytics.dev/api/logos/python.svg?variant=clay\&shape=squircle\&theme=gitlytics-light)" width="85" alt="Python"/> \<img src="[https://api.gitlytics.dev/api/logos/java.svg?variant=clay&shape=squircle&theme=gitlytics-light](https://api.gitlytics.dev/api/logos/java.svg?variant=clay\&shape=squircle\&theme=gitlytics-light)" width="85" alt="Java"/> \<img src="[https://api.gitlytics.dev/api/logos/c.svg?variant=clay&shape=squircle&theme=gitlytics-light](https://api.gitlytics.dev/api/logos/c.svg?variant=clay\&shape=squircle\&theme=gitlytics-light)" width="85" alt="C"/>
+<img src="https://skillicons.dev/icons?i=python,java,c" />
 
-### 🌐 Web Development
+### Web Development
 
-\<img src="[https://api.gitlytics.dev/api/logos/html.svg?variant=clay&shape=squircle&theme=gitlytics-light](https://api.gitlytics.dev/api/logos/html.svg?variant=clay\&shape=squircle\&theme=gitlytics-light)" width="85" alt="HTML"/> \<img src="[https://api.gitlytics.dev/api/logos/css.svg?variant=clay&shape=squircle&theme=gitlytics-light](https://api.gitlytics.dev/api/logos/css.svg?variant=clay\&shape=squircle\&theme=gitlytics-light)" width="85" alt="CSS"/> \<img src="[https://api.gitlytics.dev/api/logos/javascript.svg?variant=clay&shape=squircle&theme=gitlytics-light](https://api.gitlytics.dev/api/logos/javascript.svg?variant=clay\&shape=squircle\&theme=gitlytics-light)" width="85" alt="JavaScript"/>
+<img src="https://skillicons.dev/icons?i=html,css,js" />
 
-### ⚙️ Tools & Platforms
+### Tools & Platforms
 
-\<img src="[https://api.gitlytics.dev/api/logos/git.svg?variant=clay&shape=squircle&theme=gitlytics-light](https://api.gitlytics.dev/api/logos/git.svg?variant=clay\&shape=squircle\&theme=gitlytics-light)" width="85" alt="Git"/> \<img src="[https://api.gitlytics.dev/api/logos/github.svg?variant=clay&shape=squircle&theme=gitlytics-light](https://api.gitlytics.dev/api/logos/github.svg?variant=clay\&shape=squircle\&theme=gitlytics-light)" width="85" alt="GitHub"/> \<img src="[https://api.gitlytics.dev/api/logos/vscode.svg?variant=clay&shape=squircle&theme=gitlytics-light](https://api.gitlytics.dev/api/logos/vscode.svg?variant=clay\&shape=squircle\&theme=gitlytics-light)" width="85" alt="VS Code"/> \<img src="[https://api.gitlytics.dev/api/logos/android-studio.svg?variant=clay&shape=squircle&theme=gitlytics-light](https://api.gitlytics.dev/api/logos/android-studio.svg?variant=clay\&shape=squircle\&theme=gitlytics-light)" width="85" alt="Android Studio"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio" />
 
-\</div>
+</div>
 
+---
 
 
 ## 📊 GitHub Statistics
