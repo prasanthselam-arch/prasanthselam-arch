@@ -33,30 +33,38 @@
 - 🚀 Building practical projects and improving my coding skills
 - 🎯 Goal: Become a skilled Software Developer
 
-
 ---
 
-## 🛠️ Tech Stack & Skills
+## 🛠️ Tech Stack
 
-<div align="center">
+\<div align="center">
 
 ### 💻 Programming Languages
 
-<img src="https://media.tenor.com/2uyENRmiUt0AAAAC/coding.gif" width="65"/>
+\<p> \<img src="[https://raw.githubusercontent.com/DenverCoder1/readme-typing-svg/main/demo/typing.svg](https://raw.githubusercontent.com/DenverCoder1/readme-typing-svg/main/demo/typing.svg)" width="0" /> \<img src="[https://media.giphy.com/media/KAq5w47R9rmTuvWOWa/giphy.gif](https://media.giphy.com/media/KAq5w47R9rmTuvWOWa/giphy.gif)" width="90" /> \<img src="[https://media.giphy.com/media/5t9wJjyHAOxvnxcPNk/giphy.gif](https://media.giphy.com/media/5t9wJjyHAOxvnxcPNk/giphy.gif)" width="90" /> \<img src="[https://media.giphy.com/media/SvFocn0wNMx0iv2rYz/giphy.gif](https://media.giphy.com/media/SvFocn0wNMx0iv2rYz/giphy.gif)" width="90" /> \</p>
 
-<img src="https://skillicons.dev/icons?i=python,java,c&theme=dark" />
+**Python • Java • C**
 
 ### 🌐 Web Development
 
-<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" />
+\<p> \<img src="[https://media.giphy.com/media/732k3wY2W4W7S/giphy.gif](https://media.giphy.com/media/732k3wY2W4W7S/giphy.gif)" width="90" /> \<img src="[https://media.giphy.com/media/fsEaZldNC8A1PJ3mwp/giphy.gif](https://media.giphy.com/media/fsEaZldNC8A1PJ3mwp/giphy.gif)" width="90" /> \<img src="[https://media.giphy.com/media/ln7z2eWriiQAllfVcn/giphy.gif](https://media.giphy.com/media/ln7z2eWriiQAllfVcn/giphy.gif)" width="90" /> \</p>
+
+**HTML • CSS • JavaScript**
 
 ### ⚙️ Tools & Platforms
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio&theme=dark" />
+\<p>
+\<img src="[https://media.giphy.com/media/kH1DBkPNyZPOk0BxrM/giphy.gif](https://media.giphy.com/media/kH1DBkPNyZPOk0BxrM/giphy.gif)" width="90" />
+\<img src="[https://media.giphy.com/media/kdFc8fubgS31b8DsVu/giphy.gif](https://media.giphy.com/media/kdFc8fubgS31b8DsVu/giphy.gif)" width="90" />
+\<img src="[https://media.giphy.com/media/2L0qgtN8jXj3n5G6o/giphy.gif](https://media.giphy.com/media/2L0qgtN8jXj3n5G6o/giphy.gif)" width="90" />
+\</p>
 
-</div>
+**Git • GitHub • VS Code**
+
+\</div>
 
 ---
+
 
 
 ## 📊 GitHub Statistics
