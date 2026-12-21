@@ -33,27 +33,31 @@
 - 🚀 Building practical projects and improving my coding skills
 - 🎯 Goal: Become a skilled Software Developer
 
+
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Tech Stack & Skills
 
 <div align="center">
 
-### Programming Languages
+### 💻 Programming Languages
 
-<img src="https://skillicons.dev/icons?i=python,java,c" />
+<img src="https://media.tenor.com/2uyENRmiUt0AAAAC/coding.gif" width="65"/>
 
-### Web Development
+<img src="https://skillicons.dev/icons?i=python,java,c&theme=dark" />
 
-<img src="https://skillicons.dev/icons?i=html,css,js" />
+### 🌐 Web Development
 
-### Tools & Platforms
+<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" />
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio" />
+### ⚙️ Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio&theme=dark" />
 
 </div>
 
 ---
+
 
 ## 📊 GitHub Statistics
 
