@@ -33,37 +33,23 @@
 - 🚀 Building practical projects and improving my coding skills
 - 🎯 Goal: Become a skilled Software Developer
 
----
-
 ## 🛠️ Tech Stack
 
 \<div align="center">
 
 ### 💻 Programming Languages
 
-\<p> \<img src="[https://raw.githubusercontent.com/DenverCoder1/readme-typing-svg/main/demo/typing.svg](https://raw.githubusercontent.com/DenverCoder1/readme-typing-svg/main/demo/typing.svg)" width="0" /> \<img src="[https://media.giphy.com/media/KAq5w47R9rmTuvWOWa/giphy.gif](https://media.giphy.com/media/KAq5w47R9rmTuvWOWa/giphy.gif)" width="90" /> \<img src="[https://media.giphy.com/media/5t9wJjyHAOxvnxcPNk/giphy.gif](https://media.giphy.com/media/5t9wJjyHAOxvnxcPNk/giphy.gif)" width="90" /> \<img src="[https://media.giphy.com/media/SvFocn0wNMx0iv2rYz/giphy.gif](https://media.giphy.com/media/SvFocn0wNMx0iv2rYz/giphy.gif)" width="90" /> \</p>
-
-**Python • Java • C**
+\<img src="[https://api.gitlytics.dev/api/logos/python.svg?variant=clay&shape=squircle&theme=gitlytics-light](https://api.gitlytics.dev/api/logos/python.svg?variant=clay\&shape=squircle\&theme=gitlytics-light)" width="85" alt="Python"/> \<img src="[https://api.gitlytics.dev/api/logos/java.svg?variant=clay&shape=squircle&theme=gitlytics-light](https://api.gitlytics.dev/api/logos/java.svg?variant=clay\&shape=squircle\&theme=gitlytics-light)" width="85" alt="Java"/> \<img src="[https://api.gitlytics.dev/api/logos/c.svg?variant=clay&shape=squircle&theme=gitlytics-light](https://api.gitlytics.dev/api/logos/c.svg?variant=clay\&shape=squircle\&theme=gitlytics-light)" width="85" alt="C"/>
 
 ### 🌐 Web Development
 
-\<p> \<img src="[https://media.giphy.com/media/732k3wY2W4W7S/giphy.gif](https://media.giphy.com/media/732k3wY2W4W7S/giphy.gif)" width="90" /> \<img src="[https://media.giphy.com/media/fsEaZldNC8A1PJ3mwp/giphy.gif](https://media.giphy.com/media/fsEaZldNC8A1PJ3mwp/giphy.gif)" width="90" /> \<img src="[https://media.giphy.com/media/ln7z2eWriiQAllfVcn/giphy.gif](https://media.giphy.com/media/ln7z2eWriiQAllfVcn/giphy.gif)" width="90" /> \</p>
-
-**HTML • CSS • JavaScript**
+\<img src="[https://api.gitlytics.dev/api/logos/html.svg?variant=clay&shape=squircle&theme=gitlytics-light](https://api.gitlytics.dev/api/logos/html.svg?variant=clay\&shape=squircle\&theme=gitlytics-light)" width="85" alt="HTML"/> \<img src="[https://api.gitlytics.dev/api/logos/css.svg?variant=clay&shape=squircle&theme=gitlytics-light](https://api.gitlytics.dev/api/logos/css.svg?variant=clay\&shape=squircle\&theme=gitlytics-light)" width="85" alt="CSS"/> \<img src="[https://api.gitlytics.dev/api/logos/javascript.svg?variant=clay&shape=squircle&theme=gitlytics-light](https://api.gitlytics.dev/api/logos/javascript.svg?variant=clay\&shape=squircle\&theme=gitlytics-light)" width="85" alt="JavaScript"/>
 
 ### ⚙️ Tools & Platforms
 
-\<p>
-\<img src="[https://media.giphy.com/media/kH1DBkPNyZPOk0BxrM/giphy.gif](https://media.giphy.com/media/kH1DBkPNyZPOk0BxrM/giphy.gif)" width="90" />
-\<img src="[https://media.giphy.com/media/kdFc8fubgS31b8DsVu/giphy.gif](https://media.giphy.com/media/kdFc8fubgS31b8DsVu/giphy.gif)" width="90" />
-\<img src="[https://media.giphy.com/media/2L0qgtN8jXj3n5G6o/giphy.gif](https://media.giphy.com/media/2L0qgtN8jXj3n5G6o/giphy.gif)" width="90" />
-\</p>
-
-**Git • GitHub • VS Code**
+\<img src="[https://api.gitlytics.dev/api/logos/git.svg?variant=clay&shape=squircle&theme=gitlytics-light](https://api.gitlytics.dev/api/logos/git.svg?variant=clay\&shape=squircle\&theme=gitlytics-light)" width="85" alt="Git"/> \<img src="[https://api.gitlytics.dev/api/logos/github.svg?variant=clay&shape=squircle&theme=gitlytics-light](https://api.gitlytics.dev/api/logos/github.svg?variant=clay\&shape=squircle\&theme=gitlytics-light)" width="85" alt="GitHub"/> \<img src="[https://api.gitlytics.dev/api/logos/vscode.svg?variant=clay&shape=squircle&theme=gitlytics-light](https://api.gitlytics.dev/api/logos/vscode.svg?variant=clay\&shape=squircle\&theme=gitlytics-light)" width="85" alt="VS Code"/> \<img src="[https://api.gitlytics.dev/api/logos/android-studio.svg?variant=clay&shape=squircle&theme=gitlytics-light](https://api.gitlytics.dev/api/logos/android-studio.svg?variant=clay\&shape=squircle\&theme=gitlytics-light)" width="85" alt="Android Studio"/>
 
 \</div>
-
----
 
 
 
